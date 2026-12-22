@@ -1,4 +1,4 @@
-# Voloshka Visuals 1.0.0 (Fabric, Minecraft 1.21.4)
+# Voloshka Visuals 1.1.0 (Fabric, Minecraft 1.21.4)
 
 ## Збірка
 Потрібні JDK 21 та інтернет (перший запуск завантажує Gradle, Minecraft і Fabric).
@@ -6,7 +6,7 @@
     Windows:      gradlew build
     Linux/macOS:  ./gradlew build
 
-Результат: `build/libs/VoloshkaVisuals-1.0.0.jar`.
+Результат: `build/libs/VoloshkaVisuals-1.1.0.jar`.
 
 ## Встановлення
 1. Встановіть Fabric Loader для 1.21.4.
@@ -20,10 +20,19 @@
 
 Конфіги: `config/voloshka/profiles/*.json`.
 
+## Нове в 1.1.0 (Visuals)
+- Screen Stretch: розтяг 4:3, 5:4, 16:10 або свій.
+- Item Physics: предмети перекидаються в польоті й лежать на землі.
+- Custom Hand: стилі удару (Old, Smooth, Slam, Spin, Push) і тривалість анімації.
+- Sword Angle: свій кут меча.
+- Плавніше меню: прокрутка, перемикання категорій.
+
+Без комп'ютера з Java: залийте проєкт на GitHub, вкладка Actions збере jar.
+
 ## Стан проєкту
 Код НЕ компілювався і не запускався в грі. Можливі помилки збірки.
 
 Ще не реалізовано: Custom Sky, Motion Blur, плащі, 3D-перегляд персонажа, нові шрифти,
 розмиття фону окремих HUD-віджетів, кольорове освітлення (World Effects),
-пресети анімацій руки (є лише похитування).
+3D-пресети для інших предметів.
 Косметику видно тільки вам, від третьої особи. Чит-функцій немає.

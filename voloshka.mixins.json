@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "com.voloshka.visuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "WorldTimeMixin",
+    "FogMixin",
+    "HandMixin",
+    "MouseMixin",
+    "GameRendererMixin",
+    "SwingSpeedMixin",
+    "ItemEntityRenderStateMixin",
+    "ItemEntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
